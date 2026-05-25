@@ -1,0 +1,232 @@
+[
+	{ "category": "All", "description": "Shows all available elements." },
+	{
+		"category": "Header Info",
+		"description": "Top bar or informational header elements."
+	},
+	{
+		"category": "Image Accordion",
+		"description": "Accordion-style expandable image sections."
+	},
+	{
+		"category": "Icon Box",
+		"description": "Content boxes with icons and text."
+	},
+	{ "category": "Team", "description": "Team member showcase layouts." },
+	{ "category": "Heading", "description": "Styled headings and titles." },
+	{
+		"category": "Video",
+		"description": "Video embedding and display widgets."
+	},
+	{
+		"category": "Testimonial",
+		"description": "User or client feedback sections."
+	},
+	{
+		"category": "Category List",
+		"description": "Lists of categories or filters."
+	},
+	{
+		"category": "Call To Action",
+		"description": "CTA sections for conversions."
+	},
+	{
+		"category": "Pricing Table",
+		"description": "Pricing plans and comparison tables."
+	},
+	{ "category": "Image Box", "description": "Image with text content blocks." },
+	{ "category": "FAQ", "description": "Frequently asked questions sections." },
+	{ "category": "Header", "description": "Main website header layouts." },
+	{
+		"category": "Footer",
+		"description": "Website footer layouts and content."
+	},
+	{
+		"category": "Drop Caps",
+		"description": "Stylized large first-letter typography."
+	},
+	{ "category": "Piechart", "description": "Pie chart data visualization." },
+	{ "category": "Tab", "description": "Tabbed content switching UI." },
+	{
+		"category": "Fun Fact",
+		"description": "Animated counters or facts display."
+	},
+	{ "category": "Chart", "description": "Graphs and data charts." },
+	{ "category": "Button", "description": "Standard interactive buttons." },
+	{
+		"category": "Business Hours",
+		"description": "Display working hours of a business."
+	},
+	{ "category": "Hotspot", "description": "Interactive image hotspots." },
+	{
+		"category": "Countdown Timer",
+		"description": "Time-based countdown displays."
+	},
+	{ "category": "Progress Bar", "description": "Visual progress indicators." },
+	{
+		"category": "Client Logo",
+		"description": "Showcase of client or partner logos."
+	},
+	{ "category": "Accordion", "description": "Collapsible content sections." },
+	{
+		"category": "Megamenu",
+		"description": "Large multi-column navigation menus."
+	},
+	{ "category": "Zoom", "description": "Zoomable image or content feature." },
+	{
+		"category": "Video Gallery",
+		"description": "Collection of videos in gallery format."
+	},
+	{ "category": "Blog Posts", "description": "Display of blog articles." },
+	{ "category": "Social Icons", "description": "Social media icon links." },
+	{
+		"category": "Facebook Feed",
+		"description": "Embedded Facebook posts feed."
+	},
+	{
+		"category": "Fancy Animated Text",
+		"description": "Animated typography effects."
+	},
+	{
+		"category": "Image Comparison",
+		"description": "Before/after image comparison slider."
+	},
+	{
+		"category": "Team Carousel Slider",
+		"description": "Sliding carousel for team members."
+	},
+	{
+		"category": "Stylish List",
+		"description": "Enhanced styled bullet lists."
+	},
+	{
+		"category": "Motion Text",
+		"description": "Scrolling or animated text effects."
+	},
+	{ "category": "Popup Modal", "description": "Popup window content display." },
+	{
+		"category": "Image Hover Effect",
+		"description": "Interactive hover animations on images."
+	},
+	{ "category": "Google Map", "description": "Embedded map integration." },
+	{ "category": "Lottie", "description": "Lottie JSON animations." },
+	{ "category": "Price Menu", "description": "Menu-style pricing display." },
+	{
+		"category": "Image Morphing",
+		"description": "Morphing image transitions."
+	},
+	{ "category": "Back To Top", "description": "Scroll-to-top button." },
+	{
+		"category": "Social Share",
+		"description": "Share buttons for social platforms."
+	},
+	{
+		"category": "Advanced Accordion",
+		"description": "Enhanced accordion with advanced features."
+	},
+	{
+		"category": "Timeline",
+		"description": "Chronological event timeline display."
+	},
+	{
+		"category": "Creative Button",
+		"description": "Stylized animated buttons."
+	},
+	{
+		"category": "Advanced Toggle",
+		"description": "Toggle content visibility sections."
+	},
+	{ "category": "Unfold", "description": "Expandable content blocks." },
+	{ "category": "Post Grid", "description": "Grid layout for posts." },
+	{ "category": "Post List", "description": "List layout for posts." },
+	{ "category": "Post Tab", "description": "Tabbed blog post display." },
+	{ "category": "Page List", "description": "List of website pages." },
+	{
+		"category": "Header Offcanvas",
+		"description": "Slide-out offcanvas header menu."
+	},
+	{ "category": "Twitter Feed", "description": "Embedded Twitter timeline." },
+	{
+		"category": "Instagram Feed",
+		"description": "Instagram post feed display."
+	},
+	{ "category": "Behance Feed", "description": "Behance project feed." },
+	{ "category": "Dribbble Feed", "description": "Dribbble design feed." },
+	{ "category": "Pinterest Feed", "description": "Pinterest board feed." },
+	{
+		"category": "Facebook Review",
+		"description": "Facebook review display widget."
+	},
+	{ "category": "Yelp Review", "description": "Yelp review integration." },
+	{
+		"category": "Advanced Tab",
+		"description": "Enhanced tabbed content system."
+	},
+	{
+		"category": "Flip Box",
+		"description": "Hover flip animation content boxes."
+	},
+	{
+		"category": "Audio Player",
+		"description": "Embedded audio playback widget."
+	},
+	{ "category": "WhatsApp", "description": "WhatsApp chat or contact button." },
+	{
+		"category": "Comparison Table",
+		"description": "Feature comparison tables."
+	},
+	{ "category": "Content Ticker", "description": "Scrolling text ticker." },
+	{
+		"category": "Coupon Code",
+		"description": "Discount coupon display blocks."
+	},
+	{
+		"category": "Interactive Links",
+		"description": "Engaging animated link styles."
+	},
+	{
+		"category": "Advanced Slider",
+		"description": "Highly customizable content slider."
+	},
+	{
+		"category": "Liquid Glass",
+		"description": "Glass-morphism style UI effects."
+	},
+	{
+		"category": "Advanced Search",
+		"description": "Enhanced search UI component."
+	},
+	{
+		"category": "Hero Section",
+		"description": "Main landing page hero banners."
+	},
+	{
+		"category": "Image Swap",
+		"description": "Image change on hover interaction."
+	},
+	{
+		"category": "Image Masking",
+		"description": "Masked image display effects."
+	},
+	{
+		"category": "Mouse Cursor",
+		"description": "Custom animated cursor effects."
+	},
+	{ "category": "Gallery", "description": "Image gallery layouts." },
+	{ "category": "Nav Menu", "description": "Main navigation menus." },
+	{
+		"category": "One Page Scroll",
+		"description": "Single-page scroll navigation."
+	},
+	{
+		"category": "Vertical Menu",
+		"description": "Vertical navigation menu layout."
+	},
+	{ "category": "MailChimp", "description": "Email subscription integration." },
+	{
+		"category": "Protected Content",
+		"description": "Locked or restricted content blocks."
+	},
+	{ "category": "Circle Menu", "description": "Circular navigation menu." },
+	{ "category": "Global Badge", "description": "Badge or label UI elements." }
+]
